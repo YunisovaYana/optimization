@@ -1,11 +1,12 @@
-#для Яндекса
+User-agent: *
+Disallow: /admin/
+
+# Для яндекса
 User-agent: YandexBlogs
 User-agent: YandexNews
 User-agent: YandexMedia
 User-agent: YandexBot
 
-Dissalow:/catalog/sobaki-priyuta/
-
-#для гугла
+# Для гугла
 User-agent: Googlebot-News
 User-agent: Googlebot
