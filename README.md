@@ -49,7 +49,7 @@
 | 2 | Разработка стратегии контекстной рекламы | [УП №2](https://github.com/YunisovaYana/optimization/blob/main/UP/Практическая%20работа%202%20Контекстная%20реклама.pdf) | ☐ | 🌚 |
 | 3 | Content Marketing | [УП №3](https://github.com/YunisovaYana/optimization/blob/main/UP/Практическая%20работа%203%20Контент%20маркетинг.pdf) | ☐ | 🌚 |
 | 4 | Социальный медиа маркетинг | [УП №4](https://github.com/YunisovaYana/optimization/blob/main/UP/Практическая%20работа%204%20SMM.pdf) | ☐ | 🌚 |
-| 5 | Мобильный маркетинг | [УП №5](https://github.com/YunisovaYana/optimization/blob/main/photki/rab12.jpg) | ☐ | ☔ |
+| 5 | Мобильный маркетинг | [УП №5](https://github.com/YunisovaYana/optimization/blob/main/UP/Практическая%20работа%205%20Мобильный%20маркетинг.pdf) | ☐ | ☔ |
 | 6 | Email-маркетинг | [УП №6](https://github.com/YunisovaYana/optimization/blob/main/photki/rab14.jpg) | ☐ | ☔ |
 
 ### Домашние задания
