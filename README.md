@@ -51,7 +51,7 @@
 | 4 | Социальный медиа маркетинг | [УП №4](https://github.com/YunisovaYana/optimization/blob/main/UP/Практическая%20работа%204%20SMM.pdf) | ☐ | 🌚 |
 | 5 | Мобильный маркетинг | [УП №5](https://github.com/YunisovaYana/optimization/blob/main/UP/Практическая%20работа%205%20Мобильный%20маркетинг.pdf) | ☐ | 🌚 |
 | 6 | Email-маркетинг | [УП №6](https://github.com/YunisovaYana/optimization/blob/main/UP/Практическая%20работа%206%20Email%20маркетинг.pdf) | ☐ | 🌚 |
-| 7 | Итоговый отчет | [УП]() | ☐ | 🌚 |
+| 7 | Итоговый отчет | [УП](https://github.com/YunisovaYana/optimization/blob/main/UP/Итоговый%20отчет%20УП%2009.02.pdf) | ☐ | 🌚 |
 
 ### Домашние задания
 | № | Название | Ссылка | Сдано? | 🌚☔ |
