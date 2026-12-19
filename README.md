@@ -24,7 +24,7 @@
 | 9 | WebSocket | [ПР №9](https://github.com/YunisovaYana/optimization/blob/main/Practice_works/Практическая%20работа%20№9.md) | ☑ | ☔ |
 | 10 | Настройка Apache + PHP-FPM в VirtualBox с SSH-доступом | [ПР №10](https://github.com/YunisovaYana/optimization/blob/main/photki/rab9.jpg) | ☑ | ☔ |
 | 11 | Настройка Nginx PHP FPM в VirtualBox с SSH доступом и WebSocket чат | [ПР №11](https://github.com/YunisovaYana/optimization/blob/main/photki/rab8.jpg) | ☑ | ☔ |
-| 12 | Редирект | [ПР №12](https://github.com/YunisovaYana/optimization/blob/main/photki/rab7.jpg) | ☐ | ☔ |
+| 12 | Редирект | [ПР №12](https://github.com/YunisovaYana/optimization/blob/main/Practice_works/Практическая%20работа%20№12.md) | ☐ | ☔ |
 | 13 | HTTPS (сертификат) | [ПР №13](https://github.com/YunisovaYana/optimization/blob/main/Practice_works/Практическая%20работа%20№13.md) | ☐ | ☔ |
 | 14 | Конверсия | [ПР №14](https://github.com/YunisovaYana/optimization/blob/main/photki/rab5.jpg) | ☐ | ☔ |
 
