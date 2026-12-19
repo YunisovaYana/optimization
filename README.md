@@ -40,7 +40,7 @@
 | 6 | ЛР №6  Системы аналитики (Google Analytics, Яндекс.Метрика) | [ЛР №6](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№6.md) | ☐ | 🌚☔ |
 | 7 | ЛР №7 Поисковая оптимизация (SEO) | [ЛР №7](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№7.md) | ☐ | 🌚 |
 | 8 | ЛР №8 Семантическое ядро и его друзьяшки| [ЛР №8](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№8.md) | ☐ | ☔ |
-| 9 | ЛР №9 Адаптивный дизайн и UX-аудит | [ЛР №9](https://github.com/YunisovaYana/optimization/blob/main/photki/rab21.jpg) | ☐ | 🌚☔ |
+| 9 | ЛР №9 Адаптивный дизайн и UX-аудит | [ЛР №9](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№9.md) | ☐ | 🌚☔ |
 
 ### Учебная практика  
 | № | Название | Ссылка | Сдано? | 🌚☔ |
