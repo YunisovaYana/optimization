@@ -36,7 +36,7 @@
 | 2 | ЛР №2 (В-3) Техническая оптимизация| [ЛР №2](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№2.md) | ☑ | 🌚 |
 | 3 | ЛР №3 Sitemap | [ЛР №3](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№3.md) | ☑ | 🌚 |
 | 4 | ЛР №4  Apache | [ЛР №4](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№4.md) | ☐ | ☔ |
-| 5 | ЛР №5   Nginx | [ЛР №5](https://github.com/YunisovaYana/optimization/blob/main/photki/rab16.jpg) | ☐ | ☔ |
+| 5 | ЛР №5   Nginx | [ЛР №5](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№5.md) | ☐ | ☔ |
 | 6 | ЛР №6  Системы аналитики (Google Analytics, Яндекс.Метрика) | [ЛР №6](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№6.md) | ☐ | 🌚☔ |
 | 7 | ЛР №7 Поисковая оптимизация (SEO) | [ЛР №7](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№7.md) | ☐ | 🌚 |
 | 8 | ЛР №8 Семантическое ядро и его друзьяшки| [ЛР №8](https://github.com/YunisovaYana/optimization/blob/main/Lab_works/Лабораторная%20работа%20№8.md) | ☐ | ☔ |
